@@ -1,0 +1,6 @@
+{
+  "name": "Najot Games",
+  "description": "Maktabga tayyorlanayotgan bolalar uchun qiziqarli o'quv o'yinlari, alifbo, matematika, mantiqiy testlar va ijodiy mashg'ulotlar platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
